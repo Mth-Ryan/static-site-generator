@@ -1,0 +1,37 @@
+﻿* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    background: #fdfdfd;
+}
+
+header {
+    background: #ffffff;
+    box-shadow: 0 4px 10px #00000011;
+    padding: 14px;
+    border-bottom: solid 1px #00000022;
+
+    & > div {
+        margin: auto;
+        max-width: 1024px;
+
+        & h1 {
+            margin: 0;
+            font-size: 24px;
+            text-decoration: none;
+        }
+    }
+}
+
+main {
+    margin: auto;
+    padding: 20px;
+    max-width: 1024px;
+}
+
+img {
+    max-width: 1024px;
+}

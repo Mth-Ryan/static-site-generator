@@ -1,0 +1,21 @@
+{
+	"folders":
+	[
+		{
+			"path": "."
+		}
+	],
+	"build_systems":
+	[
+		{
+			"name": "Build",
+			"shell_cmd": ".\\gradlew.bat shadowJar",
+			"working_dir": "$project_path"
+		},
+		{
+			"name": "Run on Example",
+			"shell_cmd": "java --sun-misc-unsafe-memory-access=allow -jar build\\libs\\static-site-generator-1.0-SNAPSHOT.jar example-blog/ExampleBlog.kts",
+			"working_dir": "$project_path"
+		}
+	]
+}
